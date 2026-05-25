@@ -1,25 +1,16 @@
-import logo from './logo.svg';
-import './App.css';
+
+import Counter from "./Counter";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <Counter initialValue={7} step={1} />
+      <Counter initialValue={-15} step={3} />
+      <Counter initialValue={10} step={5} />
+      <Counter initialValue={48} step={8} />
     </div>
   );
 }
 
 export default App;
+
